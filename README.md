@@ -19,7 +19,7 @@ phase 1. An extension to more than three phases is planned.
 
 ```r
 install.packages("remotes")
-remotes::install_github("YOUR-USERNAME/msmtiv")
+remotes::install_github("Xu-Qin/msmtiv")
 ```
 
 ## Example: Project STAR
