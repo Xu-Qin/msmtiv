@@ -1,0 +1,40 @@
+Package: msmtiv
+Type: Package
+Title: MSMT-IV Estimation of Cumulative Effects in Multisite Multiphase Trials
+Version: 0.1.0
+Authors@R: c(
+    person("Fan", "Yang", email = "yangfan1987@mail.tsinghua.edu.cn", role = "aut"),
+    person("Zhengyan", "Xu", role = "aut"),
+    person("Xu", "Qin", email = "xuqin@pitt.edu", role = c("aut", "cre")),
+    person("Guanglei", "Hong", role = "aut"))
+Author: Fan Yang [aut], Zhengyan Xu [aut], Xu Qin [aut, cre], Guanglei Hong [aut]
+Maintainer: Xu Qin <xuqin@pitt.edu>
+Description: Implements the MSMT-IV estimator of the cumulative average
+    treatment effect of a three-phase treatment sequence in multisite trials
+    in which only the first-phase treatment is randomized and participants
+    may not comply in later phases. Using the within-site random assignment
+    as an instrument, it accommodates noncompliance, unmeasured pretreatment
+    confounding, and measured posttreatment confounding. Site-level
+    intent-to-treat effects of the phase-1 assignment are combined across
+    sites to recover phase-specific, interaction, and carry-over effects.
+    Supports within-site covariate adjustment, LASSO selection of phase-3
+    interaction terms, delete-one-site jackknife inference, and pooling
+    across multiply imputed datasets with Rubin's rules. One call runs the
+    complete analysis of a data file or data frame, with data checks and
+    multiple imputation with site effects when values are missing. Includes
+    the data of the Project STAR application. The current version handles
+    three-phase interventions; an extension to interventions with more than
+    three phases is planned for a future version.
+License: GPL (>= 2)
+Encoding: UTF-8
+LazyData: true
+Depends:
+    R (>= 4.0.0)
+Imports:
+    glmnet,
+    mice,
+    parallel,
+    stats,
+    utils
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
